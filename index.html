@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javier Caro Ruiz — Infrastructure Engineer</title>
+    <meta name="description" content="Javier Caro Ruiz — Senior DevOps / SRE with 10+ years in Kubernetes, cloud-native platforms, and GitOps.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Particle background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">
+                <span class="nav-prompt">❯</span> javier@portfolio
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">about</a></li>
+                <li><a href="#skills">skills</a></li>
+                <li><a href="#education">education</a></li>
+                <li><a href="#github">github</a></li>
+            </ul>
+            <div class="theme-selector-wrapper">
+                <select id="themeSelector" class="theme-selector" aria-label="Choose theme">
+                    <option value="default">🖥 Terminal</option>
+                    <option value="purple-dream">💜 Purple Dream</option>
+                    <option value="neon-terminal">⚡ Neon Terminal</option>
+                    <option value="lavender-mist">☁️ Lavender Mist</option>
+                    <option value="sunset">🌅 Sunset</option>
+                    <option value="ocean-purple">🌊 Ocean Purple</option>
+                    <option value="midnight-lavender">🌌 Midnight Lavender</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section hero">
+            <div class="hero-content">
+                <div class="avatar-wrapper">
+                    <img src="assets/avatar.png" alt="Javier Caro Ruiz" class="avatar">
+                    <div class="avatar-glow"></div>
+                </div>
+                <div class="hero-text">
+                    <p class="hero-prompt">❯ javier@portfolio ~ $ whoami</p>
+                    <h1 class="hero-name">Javier Caro Ruiz</h1>
+                    <p class="hero-title" id="typingText"></p>
+                    <div class="hero-links">
+                        <a href="https://github.com/javiee" target="_blank" rel="noopener" class="btn btn-outline">
+                            <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/javier-caro-ruiz-920b1625/" target="_blank" rel="noopener" class="btn btn-outline">
+                            <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-indicator">
+                <span>scroll down</span>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-prompt">❯</span> cat about.md
+                </h2>
+                <div class="about-content fade-in">
+                    <p>
+                        Senior DevOps / SRE with 10+ years building and operating secure, scalable
+                        cloud-native platforms across <strong class="highlight">AWS</strong>,
+                        <strong class="highlight">Azure</strong> and
+                        <strong class="highlight">Oracle Cloud</strong>.
+                        Kubernetes is at the heart of my work — from migrating legacy workloads to
+                        running mission-critical production fleets with GitOps, Terraform and Helm.
+                    </p>
+                    <p>
+                        I thrive in fast-paced environments where priorities shift quickly,
+                        bringing a growth mindset and hands-on approach to tackle real problems
+                        and deliver lasting reliability. Currently focused on crypto infrastructure,
+                        Ethereum staking, and AI tooling to improve engineering productivity.
+                    </p>
+                    <p>
+                        Outside of work: hiking, cycling, camper vans, travelling and Crossfit.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-prompt">❯</span> ls ./skills/
+                </h2>
+                <div class="skills-grid fade-in">
+                    <div class="skill-category">
+                        <h3 class="category-title">Cloud & Infrastructure</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Linux</span>
+                                <span class="skill-years">12 yrs</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Kubernetes</span>
+                                <span class="skill-years">7 yrs</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">AWS</span>
+                                <span class="skill-years">5 yrs</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Azure</span>
+                                <span class="skill-years">1 yr</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Oracle Cloud</span>
+                                <span class="skill-years">1 yr</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Terraform</span>
+                                <span class="skill-years">5 yrs</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Ansible</span>
+                                <span class="skill-years">3 yrs</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Docker / Containerd</span>
+                                <span class="skill-years">7 yrs</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Bare Metal</span>
+                                <span class="skill-years">3 yrs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="category-title">CI/CD & Automation</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">GitOps (ArgoCD / FluxCD)</span>
+                                <span class="skill-years">6 yrs</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Helm</span>
+                                <span class="skill-years">5 yrs</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Jenkins</span>
+                                <span class="skill-years">1 yr</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">GitHub Actions</span>
+                                <span class="skill-years">3 yrs</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">GitLab CI</span>
+                                <span class="skill-years">3 yrs</span>
+                            </div>
+                        </div>
+                   </div>
+                    <div class="skill-category">
+                        <h3 class="category-title">Monitoring & Observability</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Grafana / Prometheus</span>
+                                <span class="skill-years">9 yrs</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">ELK Stack</span>
+                                <span class="skill-years">7 yrs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="category-title">Languages</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Bash / Shell</span>
+                                <span class="skill-years">13 yrs</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-years">10 yrs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section education">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-prompt">❯</span> cat ./education/
+                </h2>
+                <div class="accordion fade-in">
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">
+                            <span class="accordion-icon">▼</span>
+                            <span class="accordion-title">BSc (Hons) Computer Network Management and Design</span>
+                            <span class="accordion-date">2009 — 2013</span>
+                        </button>
+                        <div class="accordion-body">
+                            <ul class="accordion-list">
+                                <li>University of Portsmouth — First Class Honour degree</li>
+                                <li>Data communications: CCNA material, OSI model, TCP/IP, routing & switching</li>
+                                <li>Routing protocols: BGP, OSPF, RIP, EIGRP; WAN: MPLS and VPN</li>
+                                <li>Programming: PHP, C, Java; System analysis with UML</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">
+                            <span class="accordion-icon">▼</span>
+                            <span class="accordion-title">Achievements & Continuous Learning</span>
+                            <span class="accordion-date">Ongoing</span>
+                        </button>
+                        <div class="accordion-body">
+                            <ul class="accordion-list">
+                                <li>Completed Python online course (Udacity) — Computer Science track</li>
+                                <li>Languages: Spanish (native), English (fluent)</li>
+                                <li>Always learning: actively exploring AI tooling, Web3, and cloud-native innovations</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GitHub Section -->
+        <section id="github" class="section github">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-prompt">❯</span> gh activity --recent
+                </h2>
+                <div class="github-stats fade-in" id="githubStats">
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="19">0</span>
+                        <span class="stat-label">Public Repos</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-label">Followers</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="4">0</span>
+                        <span class="stat-label">Following</span>
+                    </div>
+                </div>
+                <div id="githubRepos" class="repos-grid fade-in">
+                    <div class="repos-loading">Loading repositories...</div>
+                </div>
+                <div class="github-link">
+                    <a href="https://github.com/javiee" target="_blank" rel="noopener" class="btn btn-primary">
+                        <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        View GitHub Profile
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                <span class="footer-prompt">❯</span>
+                Built with static HTML, CSS & JS — No frameworks, no dependencies.
+            </p>
+            <p class="footer-copy">
+                © <span id="year"></span> Javier Caro Ruiz. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/particles.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
